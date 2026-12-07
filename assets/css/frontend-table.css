@@ -1,0 +1,73 @@
+/**
+ * Frontend Volume Pricing Table Styles
+ */
+
+.adrightly-pricing-table-container {
+	margin: 1.5em 0;
+	padding: 1.25em;
+	background: #fafafa;
+	border: 1px solid #e2e4e7;
+	border-radius: 6px;
+}
+
+.adrightly-pricing-table-title {
+	margin-top: 0;
+	margin-bottom: 0.75em;
+	font-size: 1.1em;
+	font-weight: 600;
+	color: #2c3338;
+}
+
+.adrightly-table {
+	width: 100%;
+	border-collapse: collapse;
+	background: #ffffff;
+	font-size: 0.95em;
+	border: 1px solid #e2e4e7;
+}
+
+.adrightly-table th,
+.adrightly-table td {
+	padding: 10px 14px;
+	text-align: left;
+	border-bottom: 1px solid #e2e4e7;
+}
+
+.adrightly-table th {
+	background: #f6f7f7;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.adrightly-table tbody tr:hover {
+	background-color: #fcfcfc;
+}
+
+.adrightly-discount-tag {
+	display: inline-block;
+	padding: 3px 8px;
+	background: #e7f3ea;
+	color: #1a7a37;
+	border-radius: 4px;
+	font-weight: 600;
+	font-size: 0.9em;
+}
+
+.adrightly-unit-price {
+	font-weight: 700;
+	color: #1d2327;
+}
+
+.adrightly-cart-badge {
+	margin-top: 4px;
+	font-size: 0.85em;
+	color: #135e96;
+}
+
+@media (max-width: 600px) {
+	.adrightly-table th,
+	.adrightly-table td {
+		padding: 8px 10px;
+		font-size: 0.88em;
+	}
+}
